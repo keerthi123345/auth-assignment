@@ -34,13 +34,13 @@ A simple Node.js + Express authentication system with:
 ## 📸 API Testing Screenshots
 
 ### 1. Register
-![Register](C:\Users\HP\OneDrive\Pictures\Saved Pictures/register.png)
+![Register](C:\Users\HP\OneDrive\Pictures\Saved Pictures\register.png)
 
 ### 2. Login
-![Login](C:\Users\HP\OneDrive\Pictures\Saved Pictures/login.png)
+![Login](C:\Users\HP\OneDrive\Pictures\Saved Pictures\login.png)
 
 ### 3. Profile
-![Profile](C:\Users\HP\OneDrive\Pictures\Saved Pictures/profile.png)
+![Profile](C:\Users\HP\OneDrive\Pictures\Saved Pictures\profile.png)
 
 ---
 ## 🔑 Endpoints
